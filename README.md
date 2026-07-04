@@ -21,20 +21,32 @@
 
 ---
 
+<table>
+<br>
+<br>
+<tr>
+<td valign="top" width="65%">
+
 ## 💫 About Me
 
-I'm an aspiring **Full Stack Developer** and **AI Engineer** with a passion for building practical and user-friendly applications.
+I'm an aspiring **Full Stack Developer** and **AI Engineer** passionate about building practical applications and continuously improving my skills.
 
-Currently, I'm learning **Python, HTML, CSS, and JavaScript** while exploring modern web technologies and the fundamentals of Artificial Intelligence.
-
-I enjoy solving problems, learning new technologies, and building projects that help me improve every day. My goal is to become a skilled developer by continuously learning, experimenting, and creating meaningful software.
-
-- 🌱 Learning **Full Stack Development & AI**
+- 🌱 Currently learning **Full Stack Development & AI**
 - 💻 Working with **Python, HTML, CSS & JavaScript**
 - 🚀 Building projects to gain real-world experience
-- 📚 Passionate about problem solving and continuous learning
-- 🤝 Open to collaboration and open-source contributions
+- 📚 Exploring Data Structures & Algorithms
+- 🤝 Open to collaborations and open-source contributions
+- ⚡ Always excited to learn something new
+<p></p>
+</td>
 
+<td width="35%" align="center">
+
+<img alt="Coding" width="380" src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif">
+
+</td>
+</tr>
+</table>
 ---
 
 # 💻 Tech Stack
