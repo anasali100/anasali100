@@ -65,10 +65,9 @@ I'm an aspiring **Full Stack Developer** and **AI Engineer** passionate about bu
 # 📊 GitHub Stats
 
 <p align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=anasali100&theme=tokyonight&hide_border=true&show_icons=true&count_private=true" />
 
-<img src="https://github-readme-stats.shion.dev/api?username=anasali100&theme=tokyonight&hide_border=true&show_icons=true&count_private=true"/>
+  <br><br>
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=anasali100)](https://git.io/streak-stats)
-
-
+  <img src="https://streak-stats.demolab.com?user=anasali100&theme=tokyonight&hide_border=true" />
 </p>
