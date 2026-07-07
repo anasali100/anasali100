@@ -68,7 +68,7 @@ I'm an aspiring **Full Stack Developer** and **AI Engineer** passionate about bu
 
 <img src="https://github-readme-stats.shion.dev/api?username=anasali100&theme=tokyonight&hide_border=true&show_icons=true&count_private=true"/>
 
-<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=&theme=dark" alt="GitHub Streak" /></a>
+[![GitHub Streak](https://streak-stats.demolab.com?user=anasali100)](https://git.io/streak-stats)
 
 
 </p>
